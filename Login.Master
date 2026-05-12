@@ -1,0 +1,19 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Login.Master.cs" Inherits="ADVOCABOT.LoginMaster" %>
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>AdvocaBot - Legal Case Management</title>
+    <link href="~/CSS/style.css" rel="stylesheet" type="text/css" />
+    <link href="~/CSS/login.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body class="login-body">
+    <form id="form1" runat="server">
+        <div class="login-header">
+            <span class="logo-icon">&#10022;</span>
+            <span class="logo-text">AdvocaBot</span>
+        </div>
+        <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+    </form>
+</body>
+</html>
